@@ -3,9 +3,8 @@
 **Disciplina:** Design Patterns & Clean Code  
 **Projeto:** Simulador de Carrinho de Compras  
 
-**Integrantes da Dupla:**  
-- Nome 1 — RA XXXXX  
-- Nome 2 — RA XXXXX  
+**Integrantes:**  
+- Felipe Meireles — RA 2012841 
 
 ---
 
@@ -74,4 +73,5 @@ carrinho/
 
 - **Caso 4 — Aplicar cupom de desconto**  
   Entrada: cupom `DESCONTO10`  
+
   Saída esperada: total reduzido em 10%.  
